@@ -1,0 +1,11 @@
+# Raw data is intentionally excluded from version control.
+data/*.csv
+data/*.zip
+report/*.pptx
+results/
+
+# Local and generated working files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.pptx
